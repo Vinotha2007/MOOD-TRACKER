@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MindEase - Mood Tracker</title>
+  <link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+  <div class="container">
+    <h1><b><u>MINDEASE</u></b></h1>
+    <p>Track your mood and thoughts every day</p>
+
+    <form id="moodForm">
+      <label for="mood">Your Mood:</label>
+      <select id="mood" required>
+        <option value="">--Select--</option>
+        <option value="5">😊 Happy</option>
+        <option value="4">🙂 Okay</option>
+        <option value="3">😐 Meh</option>
+        <option value="2">☹️ Sad</option>
+        <option value="1">😣 Stressed</option>
+      </select>
+
+      <label for="note">Note (optional):</label>
+      <textarea id="note" placeholder="What's on your mind?"></textarea>
+
+      <button type="submit">Save Entry</button>
+    </form>
+
+    <h2>📊 Mood Over Time</h2>
+    <canvas id="moodChart"></canvas>
+  </div>
+
+  <script src="chart.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
